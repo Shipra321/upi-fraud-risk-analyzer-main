@@ -18,7 +18,6 @@ _Detecting fraudulent UPI payment behavior using behavioral risk scoring, SQL an
 - <a href="#dashboard">Dashboard</a>
 - <a href="#business-recommendations">Business Recommendations</a>
 - <a href="#how-to-run">How to Run This Project</a>
-- <a href="#author">Author & Contact</a>
 
 ---
 
@@ -284,8 +283,3 @@ pip install pandas numpy matplotlib seaborn sqlalchemy pymysql reportlab
 
 <h2><a class="anchor" id="author"></a>Author & Contact</h2>
 
-**Kapil Mali**  
-Senior Data Analyst | Kantar Analytics, Pune
-🔗 LinkedIn: [LinkedIn.com/Kapil-Mali](https://www.linkedin.com/in/kapil-mali/)
-🔗 GitHub: [github.com/Kapilmali07](https://github.com/Kapilmali07)  
-🔗 Project: [upi-fraud-risk-analyzer](https://github.com/Kapilmali07/upi-fraud-risk-analyzer)
